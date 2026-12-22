@@ -1,171 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Harsha's AI projects</title>
-<meta name="claude:search" content="A one-page portfolio of three applied AI engineering projects: a multi-tenant RAG assistant over RBI regulations, an evaluation harness for a RAG system on Indian Railways rules, and FinAgent, a financial-alert ledger agent with guarded text-to-SQL. Each project lists its measured results with live demo and GitHub links. Dark, developer-tool look: near-black background, white text and glowing cyan accents and bars.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akula Guru Sai Harsha · AI engineering portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio of applied AI engineering projects in retrieval, evaluation and agents, with measured results and contact links. Colourful bento-style grid of rounded tiles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234b2ee6'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://harsha211969.github.io/">
+<meta property="og:title" content="Akula Guru Sai Harsha · AI engineering portfolio">
+<meta property="og:description" content="RAG, evaluation and agent projects, each with measured results.">
+<meta property="og:image" content="https://harsha211969.github.io/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a0c10;--ink:#e9edf3;--soft:#9aa4b2;--em:#22d3ee;--deep:#0f141b;--pink:#11161e;--line:#232a35;--panel:#151b24}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-a{color:inherit}
-h1,h2,h3{font-family:"Space Grotesk","Inter",system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-
-<style>
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:18px;border-bottom:1px solid var(--line)}
-nav b{font-weight:800;font-size:18px}
-nav .links{display:flex;gap:18px;flex-wrap:wrap}
-nav a{text-decoration:none;font-weight:600}
-nav a:hover,nav a:focus-visible{color:var(--em)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;border-bottom:1px solid var(--line)}
-.hero .intro{padding:clamp(28px,4vw,56px) clamp(16px,3vw,40px) clamp(28px,4vw,56px) 0}
-.hero h1{font-size:clamp(34px,5vw,52px)}
-.hero p{font-size:17px;max-width:56ch;color:var(--soft)}
-.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #3a4555;font-weight:600;text-decoration:none;background:transparent;color:var(--ink)}
-.btn:hover{border-color:var(--em)}
-.btn.main{background:var(--em);border-color:var(--em);color:#04141a}
-.btn{border-radius:8px}
-.btn:focus-visible{outline:3px solid var(--em);outline-offset:2px}
-.board{background:var(--deep);color:var(--ink);border-left:1px solid var(--line);padding:clamp(24px,3.5vw,48px);display:flex;flex-direction:column;justify-content:center;gap:22px}
-.board h2{font-size:clamp(22px,2.6vw,30px);color:var(--ink)}
-.bar{display:grid;gap:6px}
-.bar .lab{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:15px}
-.bar .lab span:last-child{font-weight:700;white-space:nowrap;color:var(--em)}
-.track{display:grid;gap:4px;background:#0a0c10;padding:4px;border-radius:6px;border:1px solid var(--line)}
-.track i{display:block;height:9px;background:#4b5563}
-.track em{display:block;height:14px;background:var(--em);box-shadow:0 0 18px rgba(34,211,238,.35)}
-.board small{font-size:13px;color:var(--soft)}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero .intro{padding-right:0}}
-</style>
-<div class="band" style="padding-block:0">
-<div class="wrap">
-<nav>
-  <b>Akula Guru Sai Harsha</b>
-  <div class="links"><a href="#finagent">FinAgent</a><a href="#railways">Railways eval</a><a href="#rbi">RBI assistant</a><a href="https://github.com/HARSHA211969">GitHub</a><a href="https://www.linkedin.com/in/guru-sai-harsha-akula-52151b2a1">LinkedIn</a></div>
-</nav>
-<section class="hero">
-  <div class="intro">
-    <h1>Applied AI projects, each with a measured result</h1>
-    <p>Three systems built around Indian finance and travel data: an agent that turns bank alerts into an auditable ledger, an evaluation harness that found and fixed why a RAG system gave outdated answers, and a multi-tenant regulatory assistant. Every project ships with its test set, its numbers and its known failure modes.</p>
-    <div class="cta">
-      <a class="btn main" href="https://finagent-j9mw.onrender.com">Try FinAgent live</a>
-      <a class="btn" href="https://rbi-regulatory-assistant.streamlit.app">Try the RBI assistant</a>
-    </div>
-  </div>
-  <div class="board" aria-label="Before and after results">
-    <h2>What the fixes changed</h2>
-    <div id="bars"></div>
-    <small>Thin grey bar: before the fix. Thick cyan bar: after. Results from each project's own test set.</small>
-  </div>
-</section>
-</div>
-</div>
-
-<style>
-.projects{display:grid;gap:0;border-bottom:1px solid var(--line)}
-.proj{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border-top:1px solid var(--line)}
-.proj:first-child{border-top:0}
-.proj .txt{padding:clamp(24px,3vw,40px) clamp(16px,3vw,40px) clamp(24px,3vw,40px) 0}
-.proj h3{font-size:clamp(26px,3vw,36px)}
-.proj .kind{font-weight:600;color:var(--em);margin:0 0 8px}
-.proj ul{padding-left:20px;margin:14px 0 0}
-.proj li{margin:6px 0;max-width:62ch}
-.proj .stack-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.tag{font-size:13px;font-weight:600;padding:4px 10px;background:var(--panel);border:1px solid var(--line);border-radius:999px}
-.proj .nums{background:var(--pink);border-left:1px solid var(--line);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:18px;justify-content:center}
-.num b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1;color:var(--em)}
-.num span{font-size:15px}
-.proj .go{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}.proj .txt{padding-right:0}}
-</style>
-<div class="band" style="padding-block:0">
-<div class="wrap projects" id="list"></div>
-</div>
-
-<style>
-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:24px;font-size:15px;color:var(--soft)}
-footer a{font-weight:600;color:var(--ink)}
-</style>
-<div class="band" style="padding-block:0">
-<div class="wrap">
-<footer>
-  <span>Akula Guru Sai Harsha · 2027 batch · Hyderabad · <a href="mailto:gurusaiharsha30@gmail.com">gurusaiharsha30@gmail.com</a></span>
-  <span><a href="https://github.com/HARSHA211969">GitHub</a> · <a href="https://www.linkedin.com/in/guru-sai-harsha-akula-52151b2a1">LinkedIn</a></span>
-</footer>
-</div>
-</div>
-
-<script>
-{
-const bars = [
-  {lab: "Railways RAG: answers correct", a: 84, b: 91, txt: "84% → 91%"},
-  {lab: "Railways RAG: rule-change traps", a: 50, b: 100, txt: "3/6 → 6/6"},
-  {lab: "FinAgent: extraction F1, unseen formats", a: 78, b: 93, txt: "0.78 → 0.93"},
-  {lab: "FinAgent: text-to-SQL, perfect ledger", a: 0, b: 100, txt: "13/13"}
-];
-document.getElementById("bars").innerHTML = bars.map(x =>
-  `<div class="bar"><div class="lab"><span>${x.lab}</span><span>${x.txt}</span></div>` +
-  `<div class="track">${x.a ? `<i style="width:${x.a}%"></i>` : ""}<em style="width:${x.b}%"></em></div></div>`).join("");
-
-const projects = [
-  {id: "finagent", name: "FinAgent", kind: "Agent · full stack · MCP",
-   text: "Turns UPI SMS, card alerts, Razorpay, Cashfree, Petpooja and IRCTC emails and PDF bank statements into an idempotent ledger, then answers questions about it with SQL that cites every transaction it used.",
-   points: [
-     "Rules + LLM extraction graph (LangGraph) with Pydantic contracts; low-confidence messages pause for one-click human approval and survive restarts.",
-     "Refunds and IRCTC cancellations reconciled to the original payment; failed mandates never count as spend; the same alert never double-counts.",
-     "Text-to-SQL behind an AST firewall and a read-only database, with a 3-attempt self-correction loop. Python does all the math.",
-     "Exposed as an MCP server for Claude Desktop and Cursor; React + FastAPI app; 46 tests."],
-   tags: ["LangGraph", "FastAPI", "React", "SQLite", "MCP", "Gemini"],
-   nums: [["0.93", "extraction F1 on bank formats it never saw (rules alone: 0.78)"], ["13/13", "SQL questions right on a perfect ledger; 12/13 end to end"], ["100%", "promos, OTPs and reminders rejected as noise"]],
-   live: "https://finagent-j9mw.onrender.com", code: "https://github.com/HARSHA211969/finagent"},
-  {id: "railways", name: "Railways RAG evaluation", kind: "RAG · evaluation harness",
-   text: "A RAG assistant over Indian Railways passenger rules, and an 82-question test set that measures where it fails. Refund rules changed in 2026, so a system that retrieves the 2015 page gives an answer that used to be right.",
-   points: [
-     "Test set with rule-change traps, source conflicts and unanswerable questions; retrieval scored by hit@5 and MRR; answers graded by a separate LLM judge.",
-     "Found a table-parsing bug that quoted pre-2015 charges, and retrieval that ranked old rules above new ones.",
-     "Fixed with date- and trust-aware re-ranking; all 3 remaining misses are written up in the README."],
-   tags: ["Qdrant", "BM25 + dense", "Cross-encoder", "LLM judge", "Groq"],
-   nums: [["91%", "answers correct, up from 84%"], ["6/6", "rule-change traps right, up from 3/6"], ["100%", "retrieval hit@5, up from 95%"]],
-   live: "", code: "https://github.com/HARSHA211969/railways-rag-eval"},
-  {id: "rbi", name: "RBI Regulatory Assistant", kind: "RAG · multi-tenant",
-   text: "A question-answering assistant over 46 RBI Master Directions (about 2,900 pages), where each bank's users also see their own private policies and never another bank's.",
-   points: [
-     "Hybrid search (BM25 + dense) in Qdrant with cross-encoder reranking; answers cite their sources.",
-     "Role-based retrieval filtering per bank and per role, with an audit log of every question.",
-     "Adversarial leakage test suite: users try to read other banks' documents."],
-   tags: ["Docling", "Qdrant", "Hybrid search", "Reranking", "Streamlit"],
-   nums: [["46", "Master Directions indexed, about 2,900 pages"], ["4/4", "test users pass the cross-tenant leakage check"]],
-   live: "https://rbi-regulatory-assistant.streamlit.app", code: "https://github.com/HARSHA211969/rbi-regulatory-assistant"}
-];
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById("list").innerHTML = projects.map(p => `
-<article class="proj" id="${p.id}">
-  <div class="txt">
-    <p class="kind">${esc(p.kind)}</p>
-    <h3>${esc(p.name)}</h3>
-    <p>${esc(p.text)}</p>
-    <ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
-    <div class="stack-row">${p.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
-  </div>
-  <div class="nums">
-    ${p.nums.map(n => `<div class="num"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}
-    <div class="go">
-      ${p.live ? `<a class="btn main" href="${p.live}">Live demo</a>` : ""}
-      <a class="btn" href="${p.code}">Code on GitHub</a>
-    </div>
-  </div>
-</article>`).join("");
-}
-</script>
-</body>
-</html>
+:root{color-scheme:light;--bg:#e9e7f2;--ink:#17132b}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Sora",system-ui,sans-serif;padding:clamp(12px,3vw,32px)}
+.grid{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.t{border-radius:28px;padding:clamp(20px,2.8vw,34px);background:#fff;display:flex;flex-direction:column;gap:12px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1;letter-spacing:-.04em;font-weight:800}
+h2{font-size:clamp(24px,2.8vw,34px);line-height:1.15;letter-spacing:-.02em}
+a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.c6{grid-column:span 6}.c4{grid-column:span 4}.c3{grid-column:span 3}.c2{grid-column:span 2}
+.violet{background:#4b2ee6;color:#fff}.lime{background:#cdf564}.coral{background:#ff7a59}.ink{background:var(--ink);color:#fff}.sky{background:#a9dcff}.pink{background:#ffc2e2}
+.small{font-size:14px;font-weight:600}
+.big{font-size:clamp(46px,6vw,76px);font-weight:800;line-height:1;letter-spacing:-.04em}
+.t ul{padding-left:18px}.t li{margin-block:4px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}h3{font-size:18px;line-height:1.3;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1.5px solid currentColor;border-radius:99px;padding:3px 12px;font-size:13px;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.links a:hover{transform:translateY(-2px)}
+.ink .links a,.violet .links a{background:#fff;color:var(--ink)}
+.stats{justify-content:center}
+.mail{font-size:clamp(20px,3.6vw,40px);font-weight:800;overflow-wrap:anywhere}
+@media(max-width:820px){.c4,.c3,.c2{grid-column:span 6}}
+@media(prefers-reduced-motion:reduce){.links a:hover{transform:none}}
+</style></head><body><main class="grid">
+<header class="t c4 violet"><p class="small">AI projects portfolio</p><h1>Hi, I'm Akula Guru Sai Harsha.</h1>
+<p>I build retrieval systems and agents, then test where they break.</p>
+<div class="links"><a href="#contact">Contact me</a><a href="https://github.com/HARSHA211969">GitHub</a><a href="https://www.linkedin.com/in/guru-sai-harsha-akula-52151b2a1">LinkedIn</a></div></header>
+<div class="t c2 lime stats"><p class="small">Studying</p><h2>B.Tech in Data Science and AI</h2><p><strong>IIIT Dharwad</strong><br>2027 batch<br>Looking for AI internships</p></div>
+<div class="t c6"><h2>About me</h2><p>I study Data Science and AI at IIIT Dharwad. My projects work with Indian banking, regulatory and railway data, and each one is checked with tests: extraction scores, a graded question set or access leakage checks. I also founded and lead a competitive BGMI team.</p></div>
+<article class="t c4 ink"><h2>FinAgent</h2><p>Turns bank alerts, payment emails and statements into one ledger, then answers questions with SQL that cites every transaction used. Uncertain entries wait for human approval.</p><ul><li>Refunds and IRCTC cancellations are matched to the original payment</li><li>Generated SQL passes a syntax-tree guard and runs on a read-only database</li><li>Works as an MCP server, so Claude Desktop and Cursor can query the ledger</li></ul><div class="chips"><span>LangGraph</span><span>FastAPI</span><span>React</span><span>SQLite</span><span>MCP</span><span>Gemini</span></div><div class="links"><a href="https://finagent-j9mw.onrender.com">Live demo</a><a href="https://github.com/HARSHA211969/finagent">Code</a></div><p class="small">Free hosting: the demo can take about a minute to wake up.</p></article>
+<div class="t c2 stats coral"><p class="big">0.93</p><p class="small">FinAgent extraction F1 on unseen bank formats, up from 0.78 with rules alone</p></div>
+<div class="t c2 stats pink"><p class="big">91%</p><p class="small">Railways RAG answers correct, up from 84%</p></div>
+<article class="t c4 sky"><h2>Railways RAG evaluation</h2><p>An 82-question test set for Indian Railways rules. It exposed a table-parsing bug and old rules outranking new ones; date- and trust-aware re-ranking fixed them.</p><ul><li>Traps for 2026 rule changes, conflicting sources and unanswerable questions</li><li>Rule-change traps went from 3/6 to 6/6 right</li><li>Retrieval hit@5 went from 95% to 100%</li></ul><div class="chips"><span>Qdrant</span><span>BM25 + dense</span><span>Cross-encoder</span><span>LLM judge</span></div><div class="links"><a href="https://github.com/HARSHA211969/railways-rag-eval">Code</a></div></article>
+<article class="t c4 "><h2>RBI Regulatory Assistant</h2><p>Cited answers over 46 RBI Master Directions. Each bank's users also see their own private policies, never another bank's.</p><ul><li>Access is filtered inside the search query, by bank and role</li><li>Leakage tests: all 4 test users passed</li><li>Audit log of every question and the text retrieved for it</li></ul><div class="chips"><span>Hybrid search</span><span>Reranking</span><span>Role-based access</span><span>Streamlit</span></div><div class="links"><a href="https://rbi-regulatory-assistant.streamlit.app">Live demo</a><a href="https://github.com/HARSHA211969/rbi-regulatory-assistant">Code</a></div></article>
+<div class="t c2 stats lime"><p class="big">2,921</p><p class="small">pages of RBI directions indexed</p></div>
+<section class="t c6"><h2>What broke and how I fixed it</h2><div class="three">
+<div><h3>Old charges in new answers</h3><p>PDF parsing merged two table columns in the Railways rules, so answers quoted a ₹60 sleeper cancellation charge instead of ₹120. I found it by reading failures and fixed it with a documented, hand-cleaned file.</p></div>
+<div><h3>Old rules ranked first</h3><p>On 4 of 6 rule-change questions, search put the 2015 rules above the 2026 ones. I tagged each document with date, status and trust level, then penalised outdated sources after reranking.</p></div>
+<div><h3>Unfamiliar bank formats</h3><p>FinAgent's rules alone scored 0.78 F1 on formats they had never seen. Adding an LLM fallback for low-confidence messages raised that to 0.93.</p></div>
+</div></section>
+<div class="t c3 coral"><h2>Toolkit</h2><div class="chips"><span>Python</span><span>FastAPI</span><span>React</span><span>LangGraph</span><span>Qdrant</span><span>SQLite</span><span>MCP</span><span>Hybrid search</span><span>LLM evaluation</span></div></div>
+<div class="t c3 pink"><h2>Whizz Esports</h2><p>Founder and in-game leader of a BGMI team. Led it to Round 4 of BGIS 2026, top 128 of 1,200 squads.</p></div>
+<footer id="contact" class="t c6 ink"><h2>Hiring an intern?</h2><a class="mail" href="mailto:gurusaiharsha30@gmail.com">gurusaiharsha30@gmail.com</a></footer>
+</main></body></html>
